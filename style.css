@@ -1,0 +1,23 @@
+ * {
+    font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    input, button {
+      padding: 8px;
+      font-size: 16px;
+      margin-top: 5px;
+    }
+    button {
+      cursor: pointer;
+    }
+    resultado {
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      max-width: 400px;
+    }
+    .erro {
+      color: red;
+      font-weight: bold;
+      margin-top: 10px;
+    }
